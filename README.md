@@ -25,7 +25,7 @@ monkie kid kins/yumes dni
 　
 
 
-[ata](https://heavenslapdog.atabook.org/),　[sp](https://heavenslapdog.straw.page/),　[prnscc](https://pronouns.cc/@heavenslapdog)
+　[straw](https://heavenslapdog.straw.page/),　[ata](https://heavenslapdog.atabook.org/),　[prnscc](https://pronouns.cc/@heavenslapdog)
 
 
 
