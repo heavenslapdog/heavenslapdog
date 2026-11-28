@@ -59,7 +59,7 @@
 [cos](https://github.com/Prime067)　[doober](https://github.com/xpale) + every1 else in pb gc
 
 
-[momo](https://github.com/Krisumees) 　 [prime](https://github.com/Primericksforehead) 　nolan　　　　♡
+[momo](https://github.com/Krisumees) 　 [prime](https://github.com/Primericksforehead) 　　nolan　　　♡
 
 </details>
 
