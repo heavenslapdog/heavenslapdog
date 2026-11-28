@@ -53,13 +53,13 @@
 
 　
 
-[nene](https://github.com/angxlpraize)　[illumina](https://github.com/infinitesourceofrisks)  [jay](https://github.com/jay-gwalker)  [danny](https://github.com/self-deprecation) [nezha](https://github.com/thirdlotusprince)
+[nene](https://github.com/angxlpraize)　[illumina](https://github.com/infinitesourceofrisks)　[jay](https://github.com/jay-gwalker)　[dad](https://github.com/self-deprecation)　[nezha](https://github.com/thirdlotusprince)
 
 
-[cos](https://github.com/Prime067) [doober](https://github.com/xpale) + every1 else in pb gc
+[cos](https://github.com/Prime067)　[doober](https://github.com/xpale) + every1 else in pb gc
 
 
-[momo](https://github.com/Krisumees)　 [prime](https://github.com/Primericksforehead) 　nolan　　　　♡
+[momo](https://github.com/Krisumees) 　 [prime](https://github.com/Primericksforehead) 　nolan　　　　♡
 
 </details>
 
