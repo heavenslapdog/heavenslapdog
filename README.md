@@ -56,10 +56,12 @@
 [nene](https://github.com/angxlpraize)　[illumina](https://github.com/infinitesourceofrisks)　[jay](https://github.com/jay-gwalker)　[dad](https://github.com/self-deprecation)　[nezha](https://github.com/thirdlotusprince)
 
 
-[cos](https://github.com/Prime067)　[doober](https://github.com/xpale) + every1 else in pb gc
+[cos](https://github.com/Prime067)　[doober](https://github.com/xpale)　[evo](https://github.com/MyceliumMorty) [shostar](https://github.com/rickmuraijack)　orion
+
+tony 　[spit](https://github.com/rottingnim) 　unimorty　 [itchy](https://github.com/hiddenvagenda)
 
 
-[momo](https://github.com/Krisumees) 　 [prime](https://github.com/Primericksforehead) 　　nolan　　　♡
+[momo](https://github.com/Krisumees) 　 [prime](https://github.com/Primericksforehead) 　nolan　　　♡
 
 </details>
 
