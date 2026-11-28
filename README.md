@@ -1,33 +1,65 @@
 <div align="center">
 
-<img width="550" height="300" alt="Image" src="https://github.com/user-attachments/assets/12e4c5b2-4d4b-4437-bbe2-b2f4d084f059" />
+<img width="500" height="270" alt="ezgif com-video-to-gif-converter (3)" src="https://github.com/user-attachments/assets/07d24868-f2cb-4a15-92ff-ee2c1eb1bd8f" />
+
+        
+        
+
+        
+
+        
+
+
+        
 
 　
+        
 
-![](https://komarev.com/ghpvc/?username=wukongdotcom&color=573771&style=glass&label=　pawns　)
+
+![](https://komarev.com/ghpvc/?username=wukongdotcom&color=573771&style=glass&label=pawns)
+
+
+
+
+
+
+[straw](https://heavenslapdog.straw.page/),  　[ataboo](https://heavenslapdog.atabook.org/),　[prnscc](https://pronouns.cc/@heavenslapdog)
 
 
 
 <div align="center">
 
-　
 
 
-[@ponytown awards](https://github.com/Ponytowns-rewards),  [@piddles.jet](https://github.com/piddlesjet),  [@pt-everypony](https://github.com/pt-everypony)
-　
-　
 
-
-monkie kid kins/yumes dni
 　
-　
+<details>
+<summary>awards</summary>
 
 　
 
-
-　[straw](https://heavenslapdog.straw.page/),　[ata](https://heavenslapdog.atabook.org/),　[prnscc](https://pronouns.cc/@heavenslapdog)
-
+[@ponytown awards](https://github.com/Ponytowns-rewards)  [@piddles.jet](https://github.com/piddlesjet)
 
 
-<sub>ill make this look cute later like i promise</sub>
+
+[@pt-everypony](https://github.com/pt-everypony)  　　　mk kins dni
+
+</details>
+
+
+　
+<details>
+<summary>cuties</summary>
+
+　
+
+[nene](https://github.com/angxlpraize)　[illumina](https://github.com/infinitesourceofrisks)  [jay](https://github.com/jay-gwalker)  [danny](https://github.com/self-deprecation) [nezha](https://github.com/thirdlotusprince)
+
+
+[cos](https://github.com/Prime067) [doober](https://github.com/xpale) + every1 else in pb gc
+
+
+[momo](https://github.com/Krisumees)　 [prime](https://github.com/Primericksforehead) 　nolan　　　　♡
+
+</details>
 
