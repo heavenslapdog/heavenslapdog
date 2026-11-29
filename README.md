@@ -9,13 +9,13 @@
 
 
 
-<img width="200" height="140" alt="3b2468a9-08d7-469e-849c-5af6b49b52d3" src="https://github.com/user-attachments/assets/440e7e82-3cd9-4dd5-acf0-6e6353fcec63" />
+<img width="180" height="120" alt="3b2468a9-08d7-469e-849c-5af6b49b52d3" src="https://github.com/user-attachments/assets/440e7e82-3cd9-4dd5-acf0-6e6353fcec63" />
         
         
 
         
 
-<img width="200" height="140" alt="image-with-gif-transparent" src="https://github.com/user-attachments/assets/801364ea-c4a3-4344-9501-abd927b3549f" />        
+<img width="180" height="120" alt="image-with-gif-transparent" src="https://github.com/user-attachments/assets/801364ea-c4a3-4344-9501-abd927b3549f" />        
 
 
         
