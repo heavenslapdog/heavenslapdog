@@ -50,7 +50,7 @@
 
 
 
-[@pt-everypony](https://github.com/pt-everypony)  　　　mk kins dni
+[@pt-everypony](https://github.com/pt-everypony)  　　mk kins dni
 
 </details>
 
