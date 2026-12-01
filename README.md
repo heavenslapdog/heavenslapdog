@@ -69,7 +69,7 @@
 tony 　[spit](https://github.com/rottingnim)　 　unimorty　　[itchy](https://github.com/hiddenvagenda)
 
 
-[momo](https://github.com/Krisumees) 　[prime](https://github.com/Primericksforehead) 　nolan　[bear](https://github.com/dearestfishes)　♡
+[momo](https://github.com/Krisumees) 　[prime](https://github.com/Primericksforehead) 　　nolan　　　♡
 
 </details>
 
