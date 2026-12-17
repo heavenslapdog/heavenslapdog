@@ -64,7 +64,7 @@
 [nene](https://github.com/angxlpraize)　[illumina](https://github.com/infinitesourceofrisks)　[jay](https://github.com/jay-gwalker)　[dad](https://github.com/self-deprecation)　[nezha](https://github.com/thirdlotusprince)
 
 
-[cos](https://github.com/Prime067)　[doober](https://github.com/xpale)　[evo](https://github.com/MyceliumMorty) [shostar](https://github.com/rickmuraijack)　orion
+[cos](https://github.com/Prime067)　[doober](https://github.com/doobered)　[evo](https://github.com/MyceliumMorty) [shostar](https://github.com/rickmuraijack)　orion
 
 tony 　[spit](https://github.com/rottingnim)　 　unimorty　　[itchy](https://github.com/hiddenvagenda)
 
