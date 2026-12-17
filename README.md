@@ -66,7 +66,7 @@
 
 [cos](https://github.com/Prime067)　[doober](https://github.com/doobered)　[evo](https://github.com/MyceliumMorty) [shostar](https://github.com/rickmuraijack)　orion
 
-tony 　[spit](https://github.com/rottingnim)　 　unimorty　　[itchy](https://github.com/hiddenvagenda)
+tony 　[spit](https://github.com/rottingnim)　 　[unimorty](https://github.com/etrnnal)　　[itchy](https://github.com/hiddenvagenda)
 
 
 [momo](https://github.com/Krisumees) 　[prime](https://github.com/Primericksforehead) 　　nolan　　　♡
