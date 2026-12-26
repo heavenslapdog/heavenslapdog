@@ -64,12 +64,9 @@
 [nene](https://github.com/angxlpraize)　[illumina](https://github.com/infinitesourceofrisks)　[jay](https://github.com/jay-gwalker)　[dad](https://github.com/self-deprecation)　[nezha](https://github.com/thirdlotusprince)
 
 
-[cos](https://github.com/Prime067)　[doober](https://github.com/doobered)　[evo](https://github.com/MyceliumMorty) [shostar](https://github.com/rickmuraijack)　orion
+pb gc divorce honeslty idk so theres just gonna be a blank here
 
-tony 　[spit](https://github.com/rottingnim)　 　[unimorty](https://github.com/etrnnal)　　[itchy](https://github.com/hiddenvagenda)
-
-
-[momo](https://github.com/Krisumees) 　[prime](https://github.com/Primericksforehead) 　　nolan　　　♡
+[cos](https://github.com/Prime067)　[momo](https://github.com/Krisumees) 　[prime](https://github.com/Primericksforehead) 　nolan　♡
 
 </details>
 
