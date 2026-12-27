@@ -63,10 +63,7 @@
 
 [nene](https://github.com/angxlpraize)　[illumina](https://github.com/infinitesourceofrisks)　[jay](https://github.com/jay-gwalker)　[dad](https://github.com/self-deprecation)　[nezha](https://github.com/thirdlotusprince)
 
-
-pb gc divorce honeslty idk so theres just gonna be a blank here
-
-[cos](https://github.com/Prime067)　[momo](https://github.com/Krisumees) 　[prime](https://github.com/Primericksforehead) 　nolan　♡
+[cos](https://github.com/Prime067)　[momo](https://github.com/Krisumees) 　[prime](https://github.com/Primericksforehead) 　nolan　　♡
 
 </details>
 
